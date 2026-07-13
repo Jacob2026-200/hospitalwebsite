@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Care room</title>
+  <desc id="desc">A comfortable recovery room with bed and bedside table.</desc>
+  <rect width="800" height="600" fill="#effafd"/>
+  <rect x="100" y="110" width="600" height="340" rx="24" fill="#ffffff" stroke="#88cfdd" stroke-width="8"/>
+  <rect x="180" y="200" width="220" height="120" rx="20" fill="#dff4f8" stroke="#0b6b7a" stroke-width="4"/>
+  <rect x="420" y="165" width="150" height="200" rx="18" fill="#0b6b7a" opacity="0.15"/>
+  <rect x="250" y="265" width="80" height="50" rx="12" fill="#ffffff" stroke="#0b6b7a" stroke-width="4"/>
+  <circle cx="290" cy="240" r="24" fill="#ffffff" stroke="#0b6b7a" stroke-width="4"/>
+  <rect x="470" y="215" width="50" height="90" rx="10" fill="#ffffff" stroke="#0b6b7a" stroke-width="4"/>
+  <rect x="120" y="458" width="560" height="25" rx="12" fill="#0b6b7a" opacity="0.18"/>
+</svg>

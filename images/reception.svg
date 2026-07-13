@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Hospital reception</title>
+  <desc id="desc">A reception desk with medical sign and chairs.</desc>
+  <rect width="800" height="600" fill="#eefaff"/>
+  <rect x="80" y="90" width="640" height="420" rx="25" fill="#ffffff" stroke="#7ccae0" stroke-width="8"/>
+  <rect x="210" y="160" width="380" height="160" rx="22" fill="#dff4f8" stroke="#0b6b7a" stroke-width="5"/>
+  <rect x="230" y="220" width="340" height="50" rx="12" fill="#0b6b7a"/>
+  <rect x="320" y="315" width="160" height="100" rx="14" fill="#cfeef3" stroke="#0b6b7a" stroke-width="4"/>
+  <circle cx="195" cy="430" r="36" fill="#ffffff" stroke="#0b6b7a" stroke-width="4"/>
+  <circle cx="605" cy="430" r="36" fill="#ffffff" stroke="#0b6b7a" stroke-width="4"/>
+  <rect x="140" y="155" width="110" height="115" rx="16" fill="#ffffff" stroke="#0b6b7a" stroke-width="5"/>
+  <path d="M160 190h70M160 212h70M160 234h53" stroke="#0b6b7a" stroke-width="8" stroke-linecap="round"/>
+  <rect x="550" y="155" width="110" height="115" rx="16" fill="#ffffff" stroke="#0b6b7a" stroke-width="5"/>
+  <path d="M570 190h70M570 212h70M570 234h53" stroke="#0b6b7a" stroke-width="8" stroke-linecap="round"/>
+</svg>

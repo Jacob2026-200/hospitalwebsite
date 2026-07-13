@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Medical team</title>
+  <desc id="desc">Illustration of doctors working together in a hospital.</desc>
+  <rect width="800" height="600" fill="#eefaff"/>
+  <circle cx="160" cy="220" r="72" fill="#cdeef6"/>
+  <circle cx="360" cy="220" r="72" fill="#cdeef6"/>
+  <circle cx="560" cy="220" r="72" fill="#cdeef6"/>
+  <rect x="110" y="288" width="100" height="170" rx="18" fill="#0b6b7a"/>
+  <rect x="310" y="288" width="100" height="170" rx="18" fill="#0b6b7a"/>
+  <rect x="510" y="288" width="100" height="170" rx="18" fill="#0b6b7a"/>
+  <rect x="146" y="338" width="28" height="90" rx="12" fill="#ffffff"/>
+  <rect x="346" y="338" width="28" height="90" rx="12" fill="#ffffff"/>
+  <rect x="546" y="338" width="28" height="90" rx="12" fill="#ffffff"/>
+  <path d="M136 236c10-36 42-56 76-56s66 20 76 56" fill="#ffe0cf"/>
+  <path d="M336 236c10-36 42-56 76-56s66 20 76 56" fill="#ffe0cf"/>
+  <path d="M536 236c10-36 42-56 76-56s66 20 76 56" fill="#ffe0cf"/>
+  <rect x="120" y="150" width="80" height="30" rx="12" fill="#ffffff"/>
+  <rect x="320" y="150" width="80" height="30" rx="12" fill="#ffffff"/>
+  <rect x="520" y="150" width="80" height="30" rx="12" fill="#ffffff"/>
+</svg>
